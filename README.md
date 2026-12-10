@@ -52,6 +52,7 @@
 | 2026-10-28 | [totp](./apps/2026-10-28-totp) | Python 标准库 | TOTP/HOTP 动态口令：Base32、HMAC 动态截断、时间窗口校验，对应两步验证 |
 | 2026-11-02 | [skiplist](./apps/2026-11-02-skiplist) | Python 标准库 | 跳表实验台：概率平衡多层链表、增删查、排名与范围查询，对应 Redis zset 底层 |
 | 2026-12-07 | [snowflake-id](./apps/2026-12-07-snowflake-id) | Python 标准库 | Snowflake 分布式 ID：64 位时间戳/机器位/序列号、时钟回拨保护、多线程唯一，含单测 |
+| 2026-12-10 | [hyperloglog](./apps/2026-12-10-hyperloglog) | Python 标准库 | HyperLogLog 基数估计：固定内存调和平均、线性计数修正、可合并可序列化，含单测 |
 
 ## 本地结构
 
