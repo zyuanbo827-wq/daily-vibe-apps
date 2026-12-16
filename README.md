@@ -53,6 +53,7 @@
 | 2026-11-02 | [skiplist](./apps/2026-11-02-skiplist) | Python 标准库 | 跳表实验台：概率平衡多层链表、增删查、排名与范围查询，对应 Redis zset 底层 |
 | 2026-12-07 | [snowflake-id](./apps/2026-12-07-snowflake-id) | Python 标准库 | Snowflake 分布式 ID：64 位时间戳/机器位/序列号、时钟回拨保护、多线程唯一，含单测 |
 | 2026-12-10 | [hyperloglog](./apps/2026-12-10-hyperloglog) | Python 标准库 | HyperLogLog 基数估计：固定内存调和平均、线性计数修正、可合并可序列化，含单测 |
+| 2026-12-16 | [pagerank](./apps/2026-12-16-pagerank) | Python 标准库 | PageRank 幂迭代：阻尼随机游走、悬挂节点与不可达处理、平稳分布排名，含单测 |
 
 ## 本地结构
 
