@@ -55,6 +55,7 @@
 | 2026-12-10 | [hyperloglog](./apps/2026-12-10-hyperloglog) | Python 标准库 | HyperLogLog 基数估计：固定内存调和平均、线性计数修正、可合并可序列化，含单测 |
 | 2026-12-16 | [pagerank](./apps/2026-12-16-pagerank) | Python 标准库 | PageRank 幂迭代：阻尼随机游走、悬挂节点与不可达处理、平稳分布排名，含单测 |
 | 2026-12-17 | [segment-tree](./apps/2026-12-17-segment-tree) | Python 标准库 | 通用 monoid 线段树：点更新/区间聚合、非交换操作保序、内建求和与最值，含单测 |
+| 2026-12-18 | [fft](./apps/2026-12-18-fft) | Python 标准库 | 快速傅里叶变换：Cooley-Tukey radix-2、自动补零、逆变换与单边频谱，含单测 |
 
 ## 本地结构
 
