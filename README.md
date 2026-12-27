@@ -59,6 +59,7 @@
 | 2026-12-20 | [kmeans](./apps/2026-12-20-kmeans) | Python 标准库 | K-means 聚类：k-means++ 初始化、空簇兜底、SSE 惯性与新点归类，含单测 |
 | 2026-12-21 | [rsa](./apps/2026-12-21-rsa) | Python 标准库 | 教学版 RSA：Miller-Rabin 素性检测、模逆、加解密与 SHA-256 签名验签，含单测 |
 | 2026-12-22 | [logistic-regression](./apps/2026-12-22-logistic-regression) | Python 标准库 | 逻辑回归二分类：批量梯度下降、L2 正则、混淆矩阵与 ROC/AUC，含单测 |
+| 2026-12-27 | [max-flow](./apps/2026-12-27-max-flow) | Python 标准库 | 最大流/最小割：Edmonds-Karp BFS 增广、残量网络、流量守恒与割边，含单测 |
 
 ## 本地结构
 
